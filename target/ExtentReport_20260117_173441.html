@@ -1,0 +1,1612 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>OpenLibrary API Automation</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report standard">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">API Test Report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Jan 17, 2026 05:34:41 pm</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('exception-view')">
+<a id="nav-exception" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bug"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="fail" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC06_Search_q_Fields</p>
+            <p class="text-sm">
+              <span>5:34:42 pm</span> / <span>00:00:02:220</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">TC06_Search_q_Fields</h5>
+<span class='badge badge-success'>01.17.2026 5:34:42 pm</span>
+<span class='badge badge-danger'>01.17.2026 5:34:44 pm</span>
+<span class='badge badge-default'>00:00:02:220</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>5:34:44 pm</td>
+        <td>
+          Final Endpoint: https://openlibrary.org/search.json?q=crime and punishment&fields=key,title,author_name,editions,editions.key,editions.title,editions.ebook_access,editions.language
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>5:34:44 pm</td>
+        <td>
+          Response Body: {
+  "numFound" : 3147,
+  "start" : 0,
+  "numFoundExact" : true,
+  "num_found" : 3147,
+  "documentation_url" : "https://openlibrary.org/dev/docs/api/search",
+  "q" : "crime and punishment",
+  "offset" : null,
+  "docs" : [ {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "cover_edition_key" : "OL55900058M",
+    "cover_i" : 14911181,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 88,
+    "first_publish_year" : 1866,
+    "has_fulltext" : false,
+    "key" : "/works/OL40766966W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "cover_edition_key" : "OL9004678M",
+    "cover_i" : 9411873,
+    "ebook_access" : "public",
+    "edition_count" : 410,
+    "first_publish_year" : 1866,
+    "has_fulltext" : true,
+    "ia" : [ "crimeandpunishme02554gut", "crime_and_punishment_0902_librivox", "harvardclassicss18elio", "elcrimenyelcasti00dostuoft", "farbrekhenunshro01dostuoft", "smtlicheromaneun12dost", "smtlicheromaneun11dost", "nybc211570", "schuldundshnerom00dost", "lecrimeetlechati00dost", "crimepunishment1917dost", "crimepunishment00dostiala", "novelsoffyodordo04dost", "crimepunishment00dostuoft", "crimepunishmentb0000unse", "crimepunishmentb00barn", "isbn_9789602938775", "crimepunishmente0000unse_f9v1", "rodionraskolniko0000dost", "crimepunishment0000unse_q3u2", "crimepunishment0000unse_h0c8", "crimepunishmentdos00dost", "crimepunishmentcompletedost", "crimepunishmentc00dost", "crimepunishmentc00fyod", "crimepunishmentw0000unse_d7g6", "crimenycastigo00dost", "crimepunishment00dost", "crimepunishme00dost", "crimepunishment0000dost", "crimepunishment00fyod", "crimepunishmentn0000dost", "crimepunishment00dost_4", "biocrimepunishment00dost", "crimepunishment0000unse_y7w3", "crimepunishment0000dost_181", "crimepunishment0000dost_p1e8", "crimepunishment01dost", "crimepunishment0000dost_l1g2", "crimepunishmentw00fyod_0", "isbn_9780679420293", "crimepunishments00fyod", "crimepunishment00dost_0", "crimepunishment0000dost_j3o5", "crimepunishmentn0000dost_t0l4", "isbn_9780743487634", "crimepunishmentn00dost", "crimepunishment0000dost_o9k8", "crimepunishmentdost00dost", "crimepunishment01dost_2", "crimepunishment02dost" ],
+    "ia_collection" : [ "americana", "audio_bookspoetry", "brigham_young_university", "cdl", "claremont_school_of_theology", "clean_list", "delawarecountydistrictlibrary", "duke_libraries", "gutenberg", "inlibrary", "internetarchivebooks", "kellylibrary", "librivoxaudio", "nationalyiddishbookcenter", "printdisabled", "robarts", "toronto", "university_of_toronto", "universityofottawa" ],
+    "key" : "/works/OL166894W",
+    "language" : [ "est", "ger", "fin", "rum", "dut", "fre", "dan", "amh", "spa", "cze", "por", "yid", "pol", "ukr", "hin", "jpn", "ita", "gre", "rus", "eng", "chi" ],
+    "lending_edition_s" : "OL46542086M",
+    "lending_identifier_s" : "crimeandpunishme02554gut",
+    "public_scan_b" : true,
+    "title" : "Преступление и наказание",
+    "id_standard_ebooks" : [ "fyodor-dostoevsky/crime-and-punishment/constance-garnett" ],
+    "id_project_gutenberg" : [ "2554" ],
+    "id_librivox" : [ "755" ]
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "cover_edition_key" : "OL32588103M",
+    "cover_i" : 11227994,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 26,
+    "first_publish_year" : 2009,
+    "has_fulltext" : false,
+    "key" : "/works/OL24574391W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "cover_edition_key" : "OL26241411M",
+    "cover_i" : 7909464,
+    "ebook_access" : "printdisabled",
+    "edition_count" : 4,
+    "first_publish_year" : 2008,
+    "has_fulltext" : true,
+    "ia" : [ "crimepunishment0000tayl" ],
+    "ia_collection" : [ "internetarchivebooks", "printdisabled" ],
+    "key" : "/works/OL17635911W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "cover_edition_key" : "OL33896988M",
+    "cover_i" : 12007921,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 10,
+    "first_publish_year" : 2013,
+    "has_fulltext" : false,
+    "key" : "/works/OL21809822W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL8494735A" ],
+    "author_name" : [ "Serajul ISLAM" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 79,
+    "first_publish_year" : 2020,
+    "has_fulltext" : false,
+    "key" : "/works/OL30573370W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Anxiety"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "cover_edition_key" : "OL32090222M",
+    "cover_i" : 10744834,
+    "ebook_access" : "borrowable",
+    "edition_count" : 6,
+    "first_publish_year" : 1960,
+    "has_fulltext" : true,
+    "ia" : [ "crimepunishmentf0000unse" ],
+    "ia_collection" : [ "inlibrary", "internetarchivebooks", "openlibrary-d-ol", "printdisabled" ],
+    "key" : "/works/OL24258326W",
+    "language" : [ "eng" ],
+    "lending_edition_s" : "OL32090222M",
+    "lending_identifier_s" : "crimepunishmentf0000unse",
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL1608382A", "OL6876487A" ],
+    "author_name" : [ "James Lamar Roberts", "Roberts, James L." ],
+    "cover_edition_key" : "OL23122188M",
+    "cover_i" : 10040573,
+    "ebook_access" : "borrowable",
+    "edition_count" : 8,
+    "first_publish_year" : 1963,
+    "has_fulltext" : true,
+    "ia" : [ "cliffsnotescrime00robe", "crimepunishmentn00robe", "cliffsnotesondos00dost" ],
+    "ia_collection" : [ "americana", "delawarecountydistrictlibrary", "inlibrary", "internetarchivebooks", "library_of_atlantis", "printdisabled" ],
+    "key" : "/works/OL6224648W",
+    "language" : [ "eng" ],
+    "lending_edition_s" : "OL23122188M",
+    "lending_identifier_s" : "cliffsnotescrime00robe",
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment Notes"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "cover_edition_key" : "OL49056597M",
+    "cover_i" : 14598234,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 10,
+    "first_publish_year" : 1993,
+    "has_fulltext" : false,
+    "key" : "/works/OL35839129W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL2913279A", "OL22242A" ],
+    "author_name" : [ "Constance Black Garnett", "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 10,
+    "first_publish_year" : 1933,
+    "has_fulltext" : false,
+    "key" : "/works/OL30857858W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL123501A" ],
+    "author_name" : [ "Cesare Beccaria" ],
+    "cover_edition_key" : "OL966224M",
+    "cover_i" : 8553099,
+    "ebook_access" : "public",
+    "edition_count" : 164,
+    "first_publish_year" : 1764,
+    "has_fulltext" : true,
+    "ia" : [ "deidelittiedelle00becc", "bub_gb_yMxXAAAAcAAJ", "b30531147", "essayoncrimespun00becc", "essayoncrimespun1775becc", "essayoncrimespun1819becc", "essayoncrimespun00becc_0", "b22020275", "deidelittiedelle00becc_0", "desdlitsetdespe00beccgoog", "deidelittiedell00beccgoog", "deidelittiedell01beccgoog", "deidelittiedell02beccgoog", "delosdelitosyde00beccgoog", "desdelitsetdespe0000becc", "lunfanzuiyuxingf0000becc", "oncrimespunishme00becc", "deidelittiedelle0000becc", "governmentofpola00rous" ],
+    "ia_collection" : [ "Boston_College_Library", "americana", "binghamton-ol", "blc", "bostonpubliclibrary", "brigham_young_university", "cdl", "europeanlibraries", "inlibrary", "internetarchivebooks", "johnadamsBPL", "johnshopkins-ol", "medicalheritagelibrary", "medicallibrary", "popularchinesebooks", "printdisabled", "the-claremont-colleges-ol", "ukmhl", "universityofarizona-ol", "universityofcoloradoboulder-ol", "wellcomelibrary" ],
+    "key" : "/works/OL1223677W",
+    "language" : [ "ita", "fre", "eng", "por", "chi", "und", "spa", "ger" ],
+    "lending_edition_s" : "OL24144349M",
+    "lending_identifier_s" : "deidelittiedelle00becc",
+    "public_scan_b" : true,
+    "title" : "Dei delitte e delle pene"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "cover_edition_key" : "OL47028008M",
+    "cover_i" : 14455065,
+    "ebook_access" : "borrowable",
+    "edition_count" : 4,
+    "first_publish_year" : 1945,
+    "has_fulltext" : true,
+    "ia" : [ "crimepunishment0000unse_r1d0", "crimepunishment0000unse_y0n1" ],
+    "ia_collection" : [ "inlibrary", "internetarchivebooks", "printdisabled" ],
+    "key" : "/works/OL34548657W",
+    "language" : [ "eng" ],
+    "lending_edition_s" : "OL46862583M",
+    "lending_identifier_s" : "crimepunishment0000unse_r1d0",
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "cover_edition_key" : "OL32236461M",
+    "cover_i" : 10870498,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 3,
+    "first_publish_year" : 1994,
+    "has_fulltext" : false,
+    "key" : "/works/OL24346640W",
+    "public_scan_b" : false,
+    "title" : "Crime And Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 13,
+    "first_publish_year" : 2018,
+    "has_fulltext" : false,
+    "key" : "/works/OL29177702W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "cover_edition_key" : "OL44912832M",
+    "cover_i" : 13115801,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 5,
+    "first_publish_year" : 1917,
+    "has_fulltext" : false,
+    "key" : "/works/OL31703044W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "cover_edition_key" : "OL8179457M",
+    "cover_i" : 8009540,
+    "ebook_access" : "borrowable",
+    "edition_count" : 1,
+    "first_publish_year" : 1984,
+    "has_fulltext" : true,
+    "ia" : [ "crimepunishment00acad" ],
+    "ia_collection" : [ "americana", "delawarecountydistrictlibrary", "inlibrary", "internetarchivebooks", "library_of_atlantis", "printdisabled", "stmaryscountylibrary" ],
+    "key" : "/works/OL17731230W",
+    "language" : [ "eng" ],
+    "lending_edition_s" : "OL8179457M",
+    "lending_identifier_s" : "crimepunishment00acad",
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL1350915A", "OL22242A" ],
+    "author_name" : [ "Michael R. Katz", "Фёдор Михайлович Достоевский" ],
+    "cover_edition_key" : "OL44920999M",
+    "cover_i" : 13116014,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 18,
+    "first_publish_year" : 1941,
+    "has_fulltext" : false,
+    "key" : "/works/OL32525579W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL421154A" ],
+    "author_name" : [ "Great Britain. Parliament." ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 4,
+    "first_publish_year" : 1968,
+    "has_fulltext" : false,
+    "key" : "/works/OL2823581W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL22242A", "OL2913279A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский", "Constance Black Garnett" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 14,
+    "first_publish_year" : 2014,
+    "has_fulltext" : false,
+    "key" : "/works/OL41621760W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL2040066A" ],
+    "author_name" : [ "Kenyon Calthrop" ],
+    "cover_edition_key" : "OL5551207M",
+    "cover_i" : 13323242,
+    "ebook_access" : "borrowable",
+    "edition_count" : 1,
+    "first_publish_year" : 1968,
+    "has_fulltext" : true,
+    "ia" : [ "crimepunishment0000calt" ],
+    "ia_collection" : [ "inlibrary", "internetarchivebooks", "printdisabled" ],
+    "key" : "/works/OL7154473W",
+    "language" : [ "eng" ],
+    "lending_edition_s" : "OL5551207M",
+    "lending_identifier_s" : "crimepunishment0000calt",
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL2913279A", "OL22242A" ],
+    "author_name" : [ "Constance Black Garnett", "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 11,
+    "first_publish_year" : 2019,
+    "has_fulltext" : false,
+    "key" : "/works/OL30033074W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "printdisabled",
+    "edition_count" : 2,
+    "first_publish_year" : 1958,
+    "has_fulltext" : true,
+    "ia" : [ "bwb_O8-CVL-649", "crimepunishment0000fyod_c9w5" ],
+    "ia_collection" : [ "internetarchivebooks", "printdisabled" ],
+    "key" : "/works/OL43052494W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "crime and punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 7,
+    "first_publish_year" : 2010,
+    "has_fulltext" : false,
+    "key" : "/works/OL39856389W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL29809A" ],
+    "author_name" : [ "Harold Bloom" ],
+    "cover_edition_key" : "OL808361M",
+    "cover_i" : 3818297,
+    "ebook_access" : "borrowable",
+    "edition_count" : 1,
+    "first_publish_year" : 1996,
+    "has_fulltext" : true,
+    "ia" : [ "crimepunishmentb00fyod_1" ],
+    "ia_collection" : [ "inlibrary", "internetarchivebooks", "printdisabled", "stmaryscountylibrary" ],
+    "key" : "/works/OL17037279W",
+    "language" : [ "eng" ],
+    "lending_edition_s" : "OL808361M",
+    "lending_identifier_s" : "crimepunishmentb00fyod_1",
+    "public_scan_b" : false,
+    "title" : "Fyodor Dostoevsky's Crime and punishment"
+  }, {
+    "author_key" : [ "OL2006864A" ],
+    "author_name" : [ "Samuel Hoare" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 1947,
+    "has_fulltext" : false,
+    "key" : "/works/OL15349636W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL2241058A" ],
+    "author_name" : [ "Leo Brady" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 1974,
+    "has_fulltext" : false,
+    "key" : "/works/OL18718649W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL1973127A" ],
+    "author_name" : [ "Rodney Ackland" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 1958,
+    "has_fulltext" : false,
+    "key" : "/works/OL18800094W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL1973127A" ],
+    "author_name" : [ "Rodney Ackland" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 1958,
+    "has_fulltext" : false,
+    "key" : "/works/OL18777621W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL4444869A" ],
+    "author_name" : [ "John Gielgud" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 1948,
+    "has_fulltext" : false,
+    "key" : "/works/OL18646695W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL4444869A" ],
+    "author_name" : [ "John Gielgud" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 1948,
+    "has_fulltext" : false,
+    "key" : "/works/OL18663975W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL4444869A" ],
+    "author_name" : [ "John Gielgud" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 1948,
+    "has_fulltext" : false,
+    "key" : "/works/OL18548017W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL2241058A" ],
+    "author_name" : [ "Leo Brady" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 1974,
+    "has_fulltext" : false,
+    "key" : "/works/OL18586457W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL1973127A" ],
+    "author_name" : [ "Rodney Ackland" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 1958,
+    "has_fulltext" : false,
+    "key" : "/works/OL18603458W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL4380528A" ],
+    "author_name" : [ "Salmon, Cyril Sir." ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 1973,
+    "has_fulltext" : false,
+    "key" : "/works/OL10551117W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 14,
+    "first_publish_year" : 2017,
+    "has_fulltext" : false,
+    "key" : "/works/OL28691472W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 8,
+    "first_publish_year" : 2018,
+    "has_fulltext" : false,
+    "key" : "/works/OL41776402W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 12,
+    "first_publish_year" : 2019,
+    "has_fulltext" : false,
+    "key" : "/works/OL30007379W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL1973127A" ],
+    "author_name" : [ "Rodney Ackland" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 2,
+    "first_publish_year" : 1948,
+    "has_fulltext" : false,
+    "key" : "/works/OL7038795W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Dostoievsky's Crime and punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 8,
+    "first_publish_year" : 1866,
+    "has_fulltext" : false,
+    "key" : "/works/OL41695535W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A", "OL2913279A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский", "Constance Black Garnett" ],
+    "ebook_access" : "borrowable",
+    "edition_count" : 4,
+    "first_publish_year" : 1950,
+    "has_fulltext" : true,
+    "ia" : [ "crimepunishment0000fyod", "bwb_W9-DDI-421" ],
+    "ia_collection" : [ "inlibrary", "internetarchivebooks", "printdisabled" ],
+    "key" : "/works/OL42419061W",
+    "language" : [ "eng" ],
+    "lending_edition_s" : "OL58786029M",
+    "lending_identifier_s" : "crimepunishment0000fyod",
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 8,
+    "first_publish_year" : 2015,
+    "has_fulltext" : false,
+    "key" : "/works/OL41525614W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL10757642A" ],
+    "author_name" : [ "James Lamar Roberts" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 2004,
+    "has_fulltext" : false,
+    "key" : "/works/OL29056258W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 2015,
+    "has_fulltext" : false,
+    "key" : "/works/OL40232862W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment : Crime and Punishment IV - VI"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "cover_edition_key" : "OL35279583M",
+    "cover_i" : 12092472,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 6,
+    "first_publish_year" : 2013,
+    "has_fulltext" : false,
+    "key" : "/works/OL26138032W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 10,
+    "first_publish_year" : 2014,
+    "has_fulltext" : false,
+    "key" : "/works/OL35847628W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A", "OL2913279A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский", "Constance Black Garnett" ],
+    "cover_edition_key" : "OL32885581M",
+    "cover_i" : 11516874,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 9,
+    "first_publish_year" : 2012,
+    "has_fulltext" : false,
+    "key" : "/works/OL24765845W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 2,
+    "first_publish_year" : 2021,
+    "has_fulltext" : false,
+    "key" : "/works/OL27268128W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL2842134A" ],
+    "author_name" : [ "Human Relations Area Files (New Haven)" ],
+    "cover_edition_key" : "OL8029088M",
+    "cover_i" : 1428876,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 2,
+    "first_publish_year" : 2002,
+    "has_fulltext" : false,
+    "key" : "/works/OL8500430W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Encyclopedia of Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 5,
+    "first_publish_year" : 1981,
+    "has_fulltext" : false,
+    "key" : "/works/OL37820754W",
+    "language" : [ "eng", "rus" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 5,
+    "first_publish_year" : 2016,
+    "has_fulltext" : false,
+    "key" : "/works/OL41601571W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL218598A" ],
+    "author_name" : [ "Richard Dargie" ],
+    "cover_edition_key" : "OL21830584M",
+    "cover_i" : 10333304,
+    "ebook_access" : "borrowable",
+    "edition_count" : 1,
+    "first_publish_year" : 2007,
+    "has_fulltext" : true,
+    "ia" : [ "ancientgreececri0000darg" ],
+    "ia_collection" : [ "cnusd-ol", "hamiltonpubliclibrary-ol", "inlibrary", "internetarchivebooks", "printdisabled" ],
+    "key" : "/works/OL1824310W",
+    "language" : [ "eng" ],
+    "lending_edition_s" : "OL21830584M",
+    "lending_identifier_s" : "ancientgreececri0000darg",
+    "public_scan_b" : false,
+    "title" : "Ancient Greek crime and punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 3,
+    "first_publish_year" : 1938,
+    "has_fulltext" : false,
+    "key" : "/works/OL31168194W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 4,
+    "first_publish_year" : 2019,
+    "has_fulltext" : false,
+    "key" : "/works/OL27121559W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL1003868A" ],
+    "author_name" : [ "Dee Cook" ],
+    "cover_edition_key" : "OL11572085M",
+    "cover_i" : 9677098,
+    "ebook_access" : "borrowable",
+    "edition_count" : 2,
+    "first_publish_year" : 1997,
+    "has_fulltext" : true,
+    "ia" : [ "povertycrimepuni0000cook" ],
+    "ia_collection" : [ "inlibrary", "internetarchivebooks", "printdisabled" ],
+    "key" : "/works/OL4778327W",
+    "language" : [ "eng" ],
+    "lending_edition_s" : "OL11572085M",
+    "lending_identifier_s" : "povertycrimepuni0000cook",
+    "public_scan_b" : false,
+    "title" : "Poverty, Crime and Punishment"
+  }, {
+    "author_key" : [ "OL3519429A" ],
+    "author_name" : [ "Coles Editorial Board" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 4,
+    "first_publish_year" : 1981,
+    "has_fulltext" : false,
+    "key" : "/works/OL8535413W",
+    "language" : [ "und", "eng" ],
+    "public_scan_b" : false,
+    "subtitle" : "notes",
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL2913279A", "OL22242A" ],
+    "author_name" : [ "Constance Black Garnett", "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 3,
+    "first_publish_year" : 2022,
+    "has_fulltext" : false,
+    "key" : "/works/OL27901429W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "CRIME and PUNISHMENT (Annotated)"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "cover_edition_key" : "OL28185674M",
+    "cover_i" : 10122122,
+    "ebook_access" : "borrowable",
+    "edition_count" : 4,
+    "first_publish_year" : 2017,
+    "has_fulltext" : true,
+    "ia" : [ "crimepunishment0000unse_l1q3" ],
+    "ia_collection" : [ "inlibrary", "internetarchivebooks", "printdisabled" ],
+    "key" : "/works/OL20819884W",
+    "language" : [ "eng" ],
+    "lending_edition_s" : "OL28185674M",
+    "lending_identifier_s" : "crimepunishment0000unse_l1q3",
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL13393636A" ],
+    "author_name" : [ "Jackson Morley: Editor" ],
+    "ebook_access" : "printdisabled",
+    "edition_count" : 2,
+    "first_publish_year" : 1973,
+    "has_fulltext" : true,
+    "ia" : [ "crimepunishmentv0000jack" ],
+    "ia_collection" : [ "internetarchivebooks", "printdisabled" ],
+    "key" : "/works/OL37191153W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 2,
+    "first_publish_year" : 2022,
+    "has_fulltext" : false,
+    "key" : "/works/OL34287142W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL2913279A", "OL22242A" ],
+    "author_name" : [ "Constance Black Garnett", "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 2,
+    "first_publish_year" : 2021,
+    "has_fulltext" : false,
+    "key" : "/works/OL27179782W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "CRIME and PUNISHMENT (Annotated)"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 2,
+    "first_publish_year" : 2021,
+    "has_fulltext" : false,
+    "key" : "/works/OL27940802W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL30457A" ],
+    "author_name" : [ "Fiona MacDonald" ],
+    "cover_edition_key" : "OL10771346M",
+    "cover_i" : 12949863,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 2,
+    "first_publish_year" : 1995,
+    "has_fulltext" : false,
+    "key" : "/works/OL15041120W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment (Timelines)"
+  }, {
+    "author_key" : [ "OL221985A" ],
+    "author_name" : [ "David Levinson" ],
+    "cover_edition_key" : "OL21086385M",
+    "cover_i" : 9531134,
+    "ebook_access" : "borrowable",
+    "edition_count" : 1,
+    "first_publish_year" : 2002,
+    "has_fulltext" : true,
+    "ia" : [ "encyclopediaofcr0004unse" ],
+    "ia_collection" : [ "californiastateuniversityfresno-ol", "dartmouthlibrary-ol", "gwulibraries-ol", "inlibrary", "internetarchivebooks", "johnshopkins-ol", "occidentalcollegelibrary-ol", "printdisabled", "riceuniversity-ol", "udc-ol", "unb-ol", "uni-ol", "universityofcoloradoboulder-ol", "universityofoklahoma-ol" ],
+    "key" : "/works/OL18399311W",
+    "language" : [ "eng" ],
+    "lending_edition_s" : "OL21086385M",
+    "lending_identifier_s" : "encyclopediaofcr0004unse",
+    "public_scan_b" : false,
+    "title" : "Encyclopedia of crime and punishment"
+  }, {
+    "author_key" : [ "OL1069514A" ],
+    "author_name" : [ "Steven Box" ],
+    "cover_edition_key" : "OL2373711M",
+    "cover_i" : 4114678,
+    "ebook_access" : "printdisabled",
+    "edition_count" : 2,
+    "first_publish_year" : 1987,
+    "has_fulltext" : true,
+    "ia" : [ "recessioncrimepu0000boxs" ],
+    "ia_collection" : [ "internetarchivebooks", "printdisabled" ],
+    "key" : "/works/OL4956897W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Recession, crime and punishment"
+  }, {
+    "author_key" : [ "OL402714A" ],
+    "author_name" : [ "Nuttall, A. D." ],
+    "cover_edition_key" : "OL4479718M",
+    "cover_i" : 8522485,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 1978,
+    "has_fulltext" : false,
+    "key" : "/works/OL2745502W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 5,
+    "first_publish_year" : 1911,
+    "has_fulltext" : false,
+    "key" : "/works/OL42236211W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL2715313A" ],
+    "author_name" : [ "Lawrance George Lux" ],
+    "cover_edition_key" : "OL12327844M",
+    "cover_i" : 2947810,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 2001,
+    "has_fulltext" : false,
+    "key" : "/works/OL8146372W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "cover_edition_key" : "OL8716827M",
+    "cover_i" : 2095267,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 2000,
+    "has_fulltext" : false,
+    "key" : "/works/OL8716827M",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL388818A", "OL388687A" ],
+    "author_name" : [ "Johnson, Robert", "Hans Toch" ],
+    "cover_edition_key" : "OL383696M",
+    "cover_i" : 2095266,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 2000,
+    "has_fulltext" : false,
+    "key" : "/works/OL23671730W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL29809A" ],
+    "author_name" : [ "Harold Bloom" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 1996,
+    "has_fulltext" : false,
+    "key" : "/works/OL33539621W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Fyodor Dostoevsky's Crime and punishment"
+  }, {
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "has_fulltext" : false,
+    "key" : "/works/OL34619993W",
+    "public_scan_b" : false,
+    "title" : "Crimes and Punishment"
+  }, {
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "has_fulltext" : false,
+    "key" : "/works/OL34615484W",
+    "public_scan_b" : false,
+    "title" : "Crimes and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 2021,
+    "has_fulltext" : false,
+    "key" : "/works/OL27146928W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 2019,
+    "has_fulltext" : false,
+    "key" : "/works/OL26575857W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 2021,
+    "has_fulltext" : false,
+    "key" : "/works/OL26969555W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL79646A", "OL388687A" ],
+    "author_name" : [ "Robert Johnson", "Hans Toch" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 1999,
+    "has_fulltext" : false,
+    "key" : "/works/OL21233389W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL14322922A" ],
+    "author_name" : [ "Kyle Noble" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 2016,
+    "has_fulltext" : false,
+    "key" : "/works/OL41357059W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL948770A" ],
+    "author_name" : [ "Michael J. Gorr" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 2000,
+    "has_fulltext" : false,
+    "key" : "/works/OL4624315W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL29809A" ],
+    "author_name" : [ "Harold Bloom" ],
+    "cover_edition_key" : "OL3673648M",
+    "cover_i" : 4740504,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 2004,
+    "has_fulltext" : false,
+    "key" : "/works/OL19158908W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Fyodor Dostoevsky's Crime and punishment"
+  }, {
+    "author_key" : [ "OL948770A", "OL452237A" ],
+    "author_name" : [ "Michael J. Gorr", "Sterling Harwood" ],
+    "cover_edition_key" : "OL1100558M",
+    "cover_i" : 11612422,
+    "ebook_access" : "printdisabled",
+    "edition_count" : 1,
+    "first_publish_year" : 1995,
+    "has_fulltext" : true,
+    "ia" : [ "crimepunishmentp0000unse_r0j4" ],
+    "ia_collection" : [ "belmont-ol", "binghamton-ol", "georgetown-university-law-library-ol", "internetarchivebooks", "occidentalcollegelibrary-ol", "printdisabled" ],
+    "key" : "/works/OL23535491W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL804133A" ],
+    "author_name" : [ "Elizabeth Melling" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 1969,
+    "has_fulltext" : false,
+    "key" : "/works/OL4212908W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment"
+  }, {
+    "author_key" : [ "OL12932324A" ],
+    "author_name" : [ "Fyodor Mikhailovich Dostoyevsky" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 12,
+    "first_publish_year" : 2015,
+    "has_fulltext" : false,
+    "key" : "/works/OL35844103W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 11,
+    "first_publish_year" : 1959,
+    "has_fulltext" : false,
+    "key" : "/works/OL33998182W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime & Punishment"
+  }, {
+    "author_key" : [ "OL6432694A", "OL10814015A", "OL22242A" ],
+    "author_name" : [ "Marilyn Campbell", "Curt Columbus", "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 4,
+    "first_publish_year" : 2004,
+    "has_fulltext" : false,
+    "key" : "/works/OL35730244W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 6,
+    "first_publish_year" : 2016,
+    "has_fulltext" : false,
+    "key" : "/works/OL40272033W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL634566A", "OL3050836A" ],
+    "author_name" : [ "John Ostrander", "Tom Mandrake" ],
+    "cover_edition_key" : "OL1219675M",
+    "cover_i" : 797985,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 2,
+    "first_publish_year" : 1993,
+    "has_fulltext" : false,
+    "key" : "/works/OL3677454W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "The Spectre"
+  }, {
+    "author_key" : [ "OL10494872A", "OL22242A" ],
+    "author_name" : [ "Michael R.Katz", "Фёдор Михайлович Достоевский" ],
+    "cover_edition_key" : "OL39231819M",
+    "cover_i" : 14455069,
+    "ebook_access" : "printdisabled",
+    "edition_count" : 8,
+    "first_publish_year" : 2008,
+    "has_fulltext" : true,
+    "ia" : [ "crimepunishmentp0000fran" ],
+    "ia_collection" : [ "internetarchivebooks", "printdisabled" ],
+    "key" : "/works/OL28165123W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL5771037A" ],
+    "author_name" : [ "Alexander Maconochie" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 5,
+    "first_publish_year" : 2018,
+    "has_fulltext" : false,
+    "key" : "/works/OL28481088W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL4345193A" ],
+    "author_name" : [ "Nigel Walker" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 3,
+    "first_publish_year" : 1965,
+    "has_fulltext" : false,
+    "key" : "/works/OL10475734W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and punishment in Britain"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 9,
+    "first_publish_year" : 2016,
+    "has_fulltext" : false,
+    "key" : "/works/OL40164950W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A", "OL2913279A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский", "Constance Black Garnett" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 9,
+    "first_publish_year" : 2015,
+    "has_fulltext" : false,
+    "key" : "/works/OL40534422W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL2890A" ],
+    "author_name" : [ "Kahlil Gibran" ],
+    "cover_edition_key" : "OL1122056M",
+    "cover_i" : 418324,
+    "ebook_access" : "public",
+    "edition_count" : 362,
+    "first_publish_year" : 1900,
+    "has_fulltext" : true,
+    "ia" : [ "prophetannotated0000unse", "prophet01gibr", "nybc206690", "prophet0000gibr_r5i5", "prophet00gibr", "prophet0000kahl_n7y4", "prophet0000gibr", "prophet0000gibr_c9o8", "prophet100gibr", "prophet0000gibr_t6l5", "elprofeta0000gibr_q4m0", "elprofeta0000gibr_d1o0", "prophet1985gibr", "prophet0000gibr_n9x0", "elprofeta0000gibr_w4b8", "prophet0000unse_v8r8", "prophet0000unse_l5n5", "derprophet0000gibr_f5c7", "leprophete0000gibr_t5z0", "leprophete0000gibr_f6p1", "elprofeta0000khal", "prophetgibr00gibr", "prophet0000gibr_b6a0", "prophet00kahl", "prophet0000kahl_u6g1", "prophet0000gibr_q0x9", "prophet00gibr_0", "prophet0000gibr_n7i9" ],
+    "ia_collection" : [ "americana", "claremont_school_of_theology", "delawarecountydistrictlibrary", "duke_libraries", "inlibrary", "internetarchivebooks", "nationalyiddishbookcenter", "printdisabled" ],
+    "key" : "/works/OL318900W",
+    "language" : [ "arm", "guj", "fre", "ger", "tur", "ara", "spa", "hrv", "kor", "eng", "chi", "yid" ],
+    "lending_edition_s" : "OL51155585M",
+    "lending_identifier_s" : "prophetannotated0000unse",
+    "public_scan_b" : true,
+    "title" : "The Prophet",
+    "id_standard_ebooks" : [ "khalil-gibran/the-prophet" ]
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 10,
+    "first_publish_year" : 2015,
+    "has_fulltext" : false,
+    "key" : "/works/OL27215199W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL6969158A" ],
+    "author_name" : [ "R. Michael Wilson" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 2,
+    "first_publish_year" : 2011,
+    "has_fulltext" : false,
+    "key" : "/works/OL39874010W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL1350901A" ],
+    "author_name" : [ "Richard Arthur Peace" ],
+    "cover_edition_key" : "OL3420715M",
+    "cover_i" : 4602362,
+    "ebook_access" : "no_ebook",
+    "edition_count" : 1,
+    "first_publish_year" : 2005,
+    "has_fulltext" : false,
+    "key" : "/works/OL18868265W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Fyodor Dostoevsky's Crime and punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 9,
+    "first_publish_year" : 2012,
+    "has_fulltext" : false,
+    "key" : "/works/OL40099358W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "borrowable",
+    "edition_count" : 5,
+    "first_publish_year" : 1958,
+    "has_fulltext" : true,
+    "ia" : [ "crimepunishment0000fyod_x5b7", "crimepunishment0000fyod_t7g0", "crimepunishment0000fyod_k1v0", "crimepunishment0000fyod_j5n5", "bwb_KR-279-176" ],
+    "ia_collection" : [ "inlibrary", "internetarchivebooks", "printdisabled" ],
+    "key" : "/works/OL43032629W",
+    "language" : [ "eng" ],
+    "lending_edition_s" : "OL58786042M",
+    "lending_identifier_s" : "crimepunishment0000fyod_x5b7",
+    "public_scan_b" : false,
+    "title" : "crime and punishment"
+  }, {
+    "author_key" : [ "OL15012027A" ],
+    "author_name" : [ "Naoyuki Ochiai" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 2,
+    "first_publish_year" : 2025,
+    "has_fulltext" : false,
+    "key" : "/works/OL42451969W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment : "
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "cover_edition_key" : "OL40377356M",
+    "cover_i" : 14455063,
+    "ebook_access" : "borrowable",
+    "edition_count" : 7,
+    "first_publish_year" : 1995,
+    "has_fulltext" : true,
+    "ia" : [ "crimepunishment0000unse_g4q9" ],
+    "ia_collection" : [ "inlibrary", "internetarchivebooks", "printdisabled" ],
+    "key" : "/works/OL29004211W",
+    "language" : [ "eng" ],
+    "lending_edition_s" : "OL40377356M",
+    "lending_identifier_s" : "crimepunishment0000unse_g4q9",
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  }, {
+    "author_key" : [ "OL22242A" ],
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "ebook_access" : "no_ebook",
+    "edition_count" : 7,
+    "first_publish_year" : 2010,
+    "has_fulltext" : false,
+    "key" : "/works/OL39998150W",
+    "language" : [ "eng" ],
+    "public_scan_b" : false,
+    "title" : "Crime and Punishment"
+  } ]
+}
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>5:34:44 pm</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.AssertionError: Response should contain editions field expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at tests.Final_TC01_06_Combined.TC06_Search_q_Fields(Final_TC01_06_Combined.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view exception-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Exception</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">1</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log badge-danger'>1</span>
+</span>
+<p class="name">java.lang.AssertionError</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>java.lang.AssertionError</h4>
+<span status="fail" class='badge log badge-danger'>1 failed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>17:34:42 pm</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>TC06_Search_q_Fields</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Jan 17, 2026 05:34:41 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Jan 17, 2026 05:34:44 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>0</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>1</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='0%'>
+<b>0</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='100%'><b>1</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='0%'><b>0</b> events passed</small></div>
+<div>
+<small data-tooltip='33%'><b>1</b> events failed,
+<b data-tooltip='%'>2</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"TC06_Search_q_Fields":2.22
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Framework</td>
+<td>RestAssured + TestNG</td>
+</tr>
+<tr>
+<td>Tester</td>
+<td>Ankita Rai</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 0,
+failParent: 1,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 0,
+failEvents: 1,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 2
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

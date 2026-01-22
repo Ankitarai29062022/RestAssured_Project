@@ -1,0 +1,2600 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>OpenLibrary API Automation</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report standard">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">API Test Report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Jan 18, 2026 09:15:06 am</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('exception-view')">
+<a id="nav-exception" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bug"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC06_Search_q_Fields</p>
+            <p class="text-sm">
+              <span>9:15:07 am</span> / <span>00:00:08:397</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">TC06_Search_q_Fields</h5>
+<span class='badge badge-success'>01.18.2026 9:15:07 am</span>
+<span class='badge badge-danger'>01.18.2026 9:15:16 am</span>
+<span class='badge badge-default'>00:00:08:397</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:15:15 am</td>
+        <td>
+          Final Endpoint: https://openlibrary.org/search.json?q=crime and punishment&fields=key,title,author_name,editions,editions.key,editions.title,editions.ebook_access,editions.language
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:15:16 am</td>
+        <td>
+          Response Body: {
+  "numFound" : 2853,
+  "start" : 0,
+  "numFoundExact" : true,
+  "num_found" : 2853,
+  "documentation_url" : "https://openlibrary.org/dev/docs/api/search",
+  "q" : "crime and punishment",
+  "offset" : null,
+  "docs" : [ {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL40766966W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 88,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL55900058M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL166894W",
+    "title" : "Преступление и наказание",
+    "editions" : {
+      "numFound" : 298,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL37044740M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "public"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL24574391W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 26,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL33954667M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL17635911W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 4,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL29177202M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL21809822W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 10,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL29781221M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Serajul ISLAM" ],
+    "key" : "/works/OL30573370W",
+    "title" : "Anxiety",
+    "editions" : {
+      "numFound" : 79,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL42166555M",
+        "title" : "Anxiety",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL24258326W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 6,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL32090222M",
+        "title" : "Crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "borrowable"
+      } ]
+    }
+  }, {
+    "author_name" : [ "James Lamar Roberts", "Roberts, James L." ],
+    "key" : "/works/OL6224648W",
+    "title" : "Crime and Punishment Notes",
+    "editions" : {
+      "numFound" : 8,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL23122188M",
+        "title" : "CliffsNotes",
+        "language" : [ "eng" ],
+        "ebook_access" : "borrowable"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL35839129W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 10,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL49056597M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Constance Black Garnett", "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL30857858W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 10,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL42559514M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Cesare Beccaria" ],
+    "key" : "/works/OL1223677W",
+    "title" : "Dei delitte e delle pene",
+    "editions" : {
+      "numFound" : 164,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL33095103M",
+        "title" : "An essay on crimes and punishments",
+        "language" : [ "eng" ],
+        "ebook_access" : "public"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL34548657W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 4,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL46862583M",
+        "title" : "Crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "borrowable"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL24346640W",
+    "title" : "Crime And Punishment",
+    "editions" : {
+      "numFound" : 3,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL32236461M",
+        "title" : "Crime And Punishment",
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL29177702W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 13,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL42574877M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL31703044W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 5,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL44190594M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "key" : "/works/OL17731230W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL8179457M",
+        "title" : "CRIME AND PUNISHMENT",
+        "language" : [ "eng" ],
+        "ebook_access" : "borrowable"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Michael R. Katz", "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL32525579W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 18,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL46232391M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Great Britain. Parliament." ],
+    "key" : "/works/OL2823581W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 4,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL14130504M",
+        "title" : "Crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский", "Constance Black Garnett" ],
+    "key" : "/works/OL41621760W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 14,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL56518521M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Kenyon Calthrop" ],
+    "key" : "/works/OL7154473W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL5551207M",
+        "title" : "Crime and punishment.",
+        "language" : [ "eng" ],
+        "ebook_access" : "borrowable"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Constance Black Garnett", "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL30033074W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 11,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL42190347M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL43052494W",
+    "title" : "crime and punishment",
+    "editions" : {
+      "numFound" : 2,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL58646805M",
+        "title" : "crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "printdisabled"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL39856389W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 7,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL54332914M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Harold Bloom" ],
+    "key" : "/works/OL17037279W",
+    "title" : "Fyodor Dostoevsky's Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL808361M",
+        "title" : "Fyodor Dostoevsky's Crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "borrowable"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Samuel Hoare" ],
+    "key" : "/works/OL15349636W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL6514498M",
+        "title" : "Crime and punishment.",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Leo Brady" ],
+    "key" : "/works/OL18718649W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL23579300M",
+        "title" : "Crime and punishment.",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Rodney Ackland" ],
+    "key" : "/works/OL18800094W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL23400741M",
+        "title" : "Crime and punishment.",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Rodney Ackland" ],
+    "key" : "/works/OL18777621W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL23579299M",
+        "title" : "Crime and punishment.",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "John Gielgud" ],
+    "key" : "/works/OL18646695W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL23579301M",
+        "title" : "Crime and punishment.",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "John Gielgud" ],
+    "key" : "/works/OL18663975W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL23400743M",
+        "title" : "Crime and punishment.",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "John Gielgud" ],
+    "key" : "/works/OL18548017W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL23557795M",
+        "title" : "Crime and punishment.",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Leo Brady" ],
+    "key" : "/works/OL18586457W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL23400742M",
+        "title" : "Crime and punishment.",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Rodney Ackland" ],
+    "key" : "/works/OL18603458W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL23702840M",
+        "title" : "Crime and punishment.",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Salmon, Cyril Sir." ],
+    "key" : "/works/OL10551117W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL13767340M",
+        "title" : "Crime and punishment.",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL28691472W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 14,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL42055971M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL41776402W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 8,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL56724522M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL30007379W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 12,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL41818616M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Rodney Ackland" ],
+    "key" : "/works/OL7038795W",
+    "title" : "Dostoievsky's Crime and punishment",
+    "editions" : {
+      "numFound" : 2,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL6051987M",
+        "title" : "Dostoievsky's Crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL41695535W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 8,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL56643852M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский", "Constance Black Garnett" ],
+    "key" : "/works/OL42419061W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 4,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL58786029M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "borrowable"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL41525614W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 8,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL56451277M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "James Lamar Roberts" ],
+    "key" : "/works/OL29056258W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL39966940M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL40232862W",
+    "title" : "Crime and Punishment : Crime and Punishment IV - VI",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL54737273M",
+        "title" : "Crime and Punishment : Crime and Punishment IV - VI",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL26138032W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 6,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL35853697M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL35847628W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 10,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL55858474M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский", "Constance Black Garnett" ],
+    "key" : "/works/OL24765845W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 9,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL34192579M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL27268128W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 2,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL37006806M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Human Relations Area Files (New Haven)" ],
+    "key" : "/works/OL8500430W",
+    "title" : "Encyclopedia of Crime and Punishment",
+    "editions" : {
+      "numFound" : 2,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL21504643M",
+        "title" : "Encyclopedia of crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL37820754W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 5,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL51313363M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL41601571W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 5,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL56492181M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Richard Dargie" ],
+    "key" : "/works/OL1824310W",
+    "title" : "Ancient Greek crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL21830584M",
+        "title" : "Ancient Greek crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "borrowable"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL31168194W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 3,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL42813001M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL27121559W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 4,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL36945709M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Dee Cook" ],
+    "key" : "/works/OL4778327W",
+    "title" : "Poverty, Crime and Punishment",
+    "editions" : {
+      "numFound" : 2,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL11572085M",
+        "title" : "Poverty, Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "borrowable"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Coles Editorial Board" ],
+    "key" : "/works/OL8535413W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 4,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL20930409M",
+        "title" : "Crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Constance Black Garnett", "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL27901429W",
+    "title" : "CRIME and PUNISHMENT (Annotated)",
+    "editions" : {
+      "numFound" : 3,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL38133833M",
+        "title" : "CRIME and PUNISHMENT (Annotated)",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL20819884W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 4,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL28185674M",
+        "title" : "Crime and Punishment",
+        "ebook_access" : "borrowable"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Jackson Morley: Editor" ],
+    "key" : "/works/OL37191153W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 2,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL58786068M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "printdisabled"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL34287142W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 2,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL46494034M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Constance Black Garnett", "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL27179782W",
+    "title" : "CRIME and PUNISHMENT (Annotated)",
+    "editions" : {
+      "numFound" : 2,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL36893603M",
+        "title" : "CRIME and PUNISHMENT (Annotated)",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL27940802W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 2,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL38188200M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Fiona MacDonald" ],
+    "key" : "/works/OL15041120W",
+    "title" : "Crime and Punishment (Timelines)",
+    "editions" : {
+      "numFound" : 2,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL11036610M",
+        "title" : "Timelines Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "David Levinson" ],
+    "key" : "/works/OL18399311W",
+    "title" : "Encyclopedia of crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL21086385M",
+        "title" : "Encyclopedia of crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "borrowable"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Steven Box" ],
+    "key" : "/works/OL4956897W",
+    "title" : "Recession, crime and punishment",
+    "editions" : {
+      "numFound" : 2,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL2373711M",
+        "title" : "Recession, crime, and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "printdisabled"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Nuttall, A. D." ],
+    "key" : "/works/OL2745502W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL4479718M",
+        "title" : "Crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL42236211W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 5,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL57707065M",
+        "title" : "Crime & punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Lawrance George Lux" ],
+    "key" : "/works/OL8146372W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL12327844M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "key" : "/works/OL8716827M",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL8716827M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Johnson, Robert", "Hans Toch" ],
+    "key" : "/works/OL23671730W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL383696M",
+        "title" : "Crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Harold Bloom" ],
+    "key" : "/works/OL33539621W",
+    "title" : "Fyodor Dostoevsky's Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL45473616M",
+        "title" : "Fyodor Dostoevsky's Crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "key" : "/works/OL34619993W",
+    "title" : "Crimes and Punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL46941574M",
+        "title" : "Crimes and Punishment",
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "key" : "/works/OL34615484W",
+    "title" : "Crimes and Punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL46935987M",
+        "title" : "Crimes and Punishment",
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL27146928W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL36851235M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL26575857W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL35974351M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL26969555W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL36560184M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Robert Johnson", "Hans Toch" ],
+    "key" : "/works/OL21233389W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL7393143M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Kyle Noble" ],
+    "key" : "/works/OL41357059W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL56173325M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Michael J. Gorr" ],
+    "key" : "/works/OL4624315W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL7785425M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Harold Bloom" ],
+    "key" : "/works/OL19158908W",
+    "title" : "Fyodor Dostoevsky's Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL3673648M",
+        "title" : "Fyodor Dostoevsky's Crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Michael J. Gorr", "Sterling Harwood" ],
+    "key" : "/works/OL23535491W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL1100558M",
+        "title" : "Crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "printdisabled"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Elizabeth Melling" ],
+    "key" : "/works/OL4212908W",
+    "title" : "Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL13679725M",
+        "title" : "Crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Fyodor Mikhailovich Dostoyevsky" ],
+    "key" : "/works/OL35844103W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 12,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL54986308M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL33998182W",
+    "title" : "Crime & Punishment",
+    "editions" : {
+      "numFound" : 11,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL46482602M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Marilyn Campbell", "Curt Columbus", "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL35730244W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 4,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL48270397M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL40272033W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 6,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL54795497M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "John Ostrander", "Tom Mandrake" ],
+    "key" : "/works/OL3677454W",
+    "title" : "The Spectre",
+    "editions" : {
+      "numFound" : 2,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL1219675M",
+        "title" : "The Spectre",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Michael R.Katz", "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL28165123W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 8,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL39233418M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Alexander Maconochie" ],
+    "key" : "/works/OL28481088W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 5,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL46405471M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Nigel Walker" ],
+    "key" : "/works/OL10475734W",
+    "title" : "Crime and punishment in Britain",
+    "editions" : {
+      "numFound" : 3,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL21616900M",
+        "title" : "Crime and punishment in Britain.",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Kahlil Gibran" ],
+    "key" : "/works/OL318900W",
+    "title" : "The Prophet",
+    "editions" : {
+      "numFound" : 5,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL23120816M",
+        "title" : "The prophet",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL40164950W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 9,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL54662253M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский", "Constance Black Garnett" ],
+    "key" : "/works/OL40534422W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 9,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL55258772M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL27215199W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 10,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL37999398M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "R. Michael Wilson" ],
+    "key" : "/works/OL39874010W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 2,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL54301979M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Richard Arthur Peace" ],
+    "key" : "/works/OL18868265W",
+    "title" : "Fyodor Dostoevsky's Crime and punishment",
+    "editions" : {
+      "numFound" : 1,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL3420715M",
+        "title" : "Fyodor Dostoevsky's Crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL40099358W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 9,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL54612631M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL43032629W",
+    "title" : "crime and punishment",
+    "editions" : {
+      "numFound" : 5,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL58786042M",
+        "title" : "crime and punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "borrowable"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Naoyuki Ochiai" ],
+    "key" : "/works/OL42451969W",
+    "title" : "Crime and Punishment : ",
+    "editions" : {
+      "numFound" : 2,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL57607879M",
+        "title" : "Crime and Punishment : ",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL29004211W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 7,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL40377356M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "borrowable"
+      } ]
+    }
+  }, {
+    "author_name" : [ "Фёдор Михайлович Достоевский" ],
+    "key" : "/works/OL39998150W",
+    "title" : "Crime and Punishment",
+    "editions" : {
+      "numFound" : 7,
+      "start" : 0,
+      "numFoundExact" : true,
+      "docs" : [ {
+        "key" : "/books/OL54550351M",
+        "title" : "Crime and Punishment",
+        "language" : [ "eng" ],
+        "ebook_access" : "no_ebook"
+      } ]
+    }
+  } ]
+}
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:15:16 am</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="2"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC06_Search_q_Fields1</p>
+            <p class="text-sm">
+              <span>9:15:16 am</span> / <span>00:00:02:633</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">TC06_Search_q_Fields1</h5>
+<span class='badge badge-success'>01.18.2026 9:15:16 am</span>
+<span class='badge badge-danger'>01.18.2026 9:15:18 am</span>
+<span class='badge badge-default'>00:00:02:633</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:15:18 am</td>
+        <td>
+          Final Endpoint: https://openlibrary.org/search.json?q=crime+and+punishment&fields=key,title,author_name,editions,editions.key,editions.title,editions.ebook_access,editions.language
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>9:15:18 am</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.RuntimeException: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "num_found" (class pojo.SearchResponse), not marked as ignorable (8 known properties: "q", "start", "numFoundExact", "documentationUrl", "num_Found", "docs", "numFound", "offset"])
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 65] (through reference chain: pojo.SearchResponse["num_found"])
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:30)
+	at io.restassured.path.json.mapping.JsonPathObjectDeserializer$deserialize.call(Unknown Source)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:125)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:139)
+	at io.restassured.internal.mapping.Jackson2Mapper.deserialize(Jackson2Mapper.groovy:58)
+	at io.restassured.mapper.ObjectMapper$deserialize.call(Unknown Source)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:125)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:139)
+	at io.restassured.internal.mapping.ObjectMapping.parseWithJackson2(ObjectMapping.groovy:254)
+	at io.restassured.internal.mapping.ObjectMapping$parseWithJackson2$0.callStatic(Unknown Source)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallStatic(CallSiteArray.java:53)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callStatic(AbstractCallSite.java:217)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callStatic(AbstractCallSite.java:240)
+	at io.restassured.internal.mapping.ObjectMapping.deserialize(ObjectMapping.groovy:56)
+	at io.restassured.internal.mapping.ObjectMapping$deserialize.call(Unknown Source)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:125)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.as(RestAssuredResponseOptionsGroovyImpl.groovy:229)
+	at io.restassured.internal.RestAssuredResponseOptionsImpl.as(RestAssuredResponseOptionsImpl.java:169)
+	at tests.Final_TC01_06_Combined.TC06_Search_q_Fields1(Final_TC01_06_Combined.java:322)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "num_found" (class pojo.SearchResponse), not marked as ignorable (8 known properties: "q", "start", "numFoundExact", "documentationUrl", "num_Found", "docs", "numFound", "offset"])
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 65] (through reference chain: pojo.SearchResponse["num_found"])
+	at com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException.from(UnrecognizedPropertyException.java:61)
+	at com.fasterxml.jackson.databind.DeserializationContext.handleUnknownProperty(DeserializationContext.java:1153)
+	at com.fasterxml.jackson.databind.deser.std.StdDeserializer.handleUnknownProperty(StdDeserializer.java:2241)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownProperty(BeanDeserializerBase.java:1793)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownVanilla(BeanDeserializerBase.java:1771)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:316)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177)
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:342)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4905)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3848)
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:28)
+	... 47 more
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="3"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_01_testSearch_Filter_q</p>
+            <p class="text-sm">
+              <span>9:15:18 am</span> / <span>00:00:01:622</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">TC_01_testSearch_Filter_q</h5>
+<span class='badge badge-success'>01.18.2026 9:15:18 am</span>
+<span class='badge badge-danger'>01.18.2026 9:15:20 am</span>
+<span class='badge badge-default'>00:00:01:622</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>9:15:20 am</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.RuntimeException: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "num_found" (class pojo.SearchResponse), not marked as ignorable (8 known properties: "q", "start", "numFoundExact", "documentationUrl", "num_Found", "docs", "numFound", "offset"])
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 63] (through reference chain: pojo.SearchResponse["num_found"])
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:30)
+	at io.restassured.path.json.mapping.JsonPathObjectDeserializer$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.Jackson2Mapper.deserialize(Jackson2Mapper.groovy:58)
+	at io.restassured.mapper.ObjectMapper$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.parseWithJackson2(ObjectMapping.groovy:254)
+	at io.restassured.internal.mapping.ObjectMapping$parseWithJackson2$0.callStatic(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.deserialize(ObjectMapping.groovy:56)
+	at io.restassured.internal.mapping.ObjectMapping$deserialize.call(Unknown Source)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.as(RestAssuredResponseOptionsGroovyImpl.groovy:229)
+	at io.restassured.internal.RestAssuredResponseOptionsImpl.as(RestAssuredResponseOptionsImpl.java:169)
+	at tests.Final_TC01_06_Combined.TC_01_testSearch_Filter_q(Final_TC01_06_Combined.java:87)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "num_found" (class pojo.SearchResponse), not marked as ignorable (8 known properties: "q", "start", "numFoundExact", "documentationUrl", "num_Found", "docs", "numFound", "offset"])
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 63] (through reference chain: pojo.SearchResponse["num_found"])
+	at com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException.from(UnrecognizedPropertyException.java:61)
+	at com.fasterxml.jackson.databind.DeserializationContext.handleUnknownProperty(DeserializationContext.java:1153)
+	at com.fasterxml.jackson.databind.deser.std.StdDeserializer.handleUnknownProperty(StdDeserializer.java:2241)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownProperty(BeanDeserializerBase.java:1793)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownVanilla(BeanDeserializerBase.java:1771)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:316)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177)
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:342)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4905)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3848)
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:28)
+	... 36 more
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="4"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_02_testSearch_Filter_title</p>
+            <p class="text-sm">
+              <span>9:15:21 am</span> / <span>00:00:01:198</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">TC_02_testSearch_Filter_title</h5>
+<span class='badge badge-success'>01.18.2026 9:15:21 am</span>
+<span class='badge badge-danger'>01.18.2026 9:15:22 am</span>
+<span class='badge badge-default'>00:00:01:198</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:15:22 am</td>
+        <td>
+          Final Endpoint : https://openlibrary.org/search.json?title=Novels (Hobbit / Lord of the Rings)
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>9:15:22 am</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.RuntimeException: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "num_found" (class pojo.SearchResponse), not marked as ignorable (8 known properties: "q", "start", "numFoundExact", "documentationUrl", "num_Found", "docs", "numFound", "offset"])
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 59] (through reference chain: pojo.SearchResponse["num_found"])
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:30)
+	at io.restassured.path.json.mapping.JsonPathObjectDeserializer$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.Jackson2Mapper.deserialize(Jackson2Mapper.groovy:58)
+	at io.restassured.mapper.ObjectMapper$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.parseWithJackson2(ObjectMapping.groovy:254)
+	at io.restassured.internal.mapping.ObjectMapping$parseWithJackson2$0.callStatic(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.deserialize(ObjectMapping.groovy:56)
+	at io.restassured.internal.mapping.ObjectMapping$deserialize.call(Unknown Source)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.as(RestAssuredResponseOptionsGroovyImpl.groovy:229)
+	at io.restassured.internal.RestAssuredResponseOptionsImpl.as(RestAssuredResponseOptionsImpl.java:169)
+	at tests.Final_TC01_06_Combined.TC_02_testSearch_Filter_title(Final_TC01_06_Combined.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "num_found" (class pojo.SearchResponse), not marked as ignorable (8 known properties: "q", "start", "numFoundExact", "documentationUrl", "num_Found", "docs", "numFound", "offset"])
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 59] (through reference chain: pojo.SearchResponse["num_found"])
+	at com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException.from(UnrecognizedPropertyException.java:61)
+	at com.fasterxml.jackson.databind.DeserializationContext.handleUnknownProperty(DeserializationContext.java:1153)
+	at com.fasterxml.jackson.databind.deser.std.StdDeserializer.handleUnknownProperty(StdDeserializer.java:2241)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownProperty(BeanDeserializerBase.java:1793)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownVanilla(BeanDeserializerBase.java:1771)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:316)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177)
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:342)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4905)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3848)
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:28)
+	... 36 more
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_02_testSearch_Filter_title</p>
+            <p class="text-sm">
+              <span>9:15:22 am</span> / <span>00:00:02:482</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">TC_02_testSearch_Filter_title</h5>
+<span class='badge badge-success'>01.18.2026 9:15:22 am</span>
+<span class='badge badge-danger'>01.18.2026 9:15:24 am</span>
+<span class='badge badge-default'>00:00:02:482</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:15:24 am</td>
+        <td>
+          Final Endpoint : https://openlibrary.org/search.json?title=The Lord of the Ring
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>9:15:24 am</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.RuntimeException: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "num_found" (class pojo.SearchResponse), not marked as ignorable (8 known properties: "q", "start", "numFoundExact", "documentationUrl", "num_Found", "docs", "numFound", "offset"])
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 63] (through reference chain: pojo.SearchResponse["num_found"])
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:30)
+	at io.restassured.path.json.mapping.JsonPathObjectDeserializer$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.Jackson2Mapper.deserialize(Jackson2Mapper.groovy:58)
+	at io.restassured.mapper.ObjectMapper$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.parseWithJackson2(ObjectMapping.groovy:254)
+	at io.restassured.internal.mapping.ObjectMapping$parseWithJackson2$0.callStatic(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.deserialize(ObjectMapping.groovy:56)
+	at io.restassured.internal.mapping.ObjectMapping$deserialize.call(Unknown Source)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.as(RestAssuredResponseOptionsGroovyImpl.groovy:229)
+	at io.restassured.internal.RestAssuredResponseOptionsImpl.as(RestAssuredResponseOptionsImpl.java:169)
+	at tests.Final_TC01_06_Combined.TC_02_testSearch_Filter_title(Final_TC01_06_Combined.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "num_found" (class pojo.SearchResponse), not marked as ignorable (8 known properties: "q", "start", "numFoundExact", "documentationUrl", "num_Found", "docs", "numFound", "offset"])
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 63] (through reference chain: pojo.SearchResponse["num_found"])
+	at com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException.from(UnrecognizedPropertyException.java:61)
+	at com.fasterxml.jackson.databind.DeserializationContext.handleUnknownProperty(DeserializationContext.java:1153)
+	at com.fasterxml.jackson.databind.deser.std.StdDeserializer.handleUnknownProperty(StdDeserializer.java:2241)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownProperty(BeanDeserializerBase.java:1793)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownVanilla(BeanDeserializerBase.java:1771)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:316)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177)
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:342)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4905)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3848)
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:28)
+	... 36 more
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="6"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_03_testSearch_filter_Author_Sort</p>
+            <p class="text-sm">
+              <span>9:15:24 am</span> / <span>00:00:01:550</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">TC_03_testSearch_filter_Author_Sort</h5>
+<span class='badge badge-success'>01.18.2026 9:15:24 am</span>
+<span class='badge badge-danger'>01.18.2026 9:15:26 am</span>
+<span class='badge badge-default'>00:00:01:550</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:15:26 am</td>
+        <td>
+          Final Endpoint: https://openlibrary.org/search.json?author=tolkien&sort=new
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>9:15:26 am</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.RuntimeException: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "num_found" (class pojo.SearchResponse), not marked as ignorable (8 known properties: "q", "start", "numFoundExact", "documentationUrl", "num_Found", "docs", "numFound", "offset"])
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 63] (through reference chain: pojo.SearchResponse["num_found"])
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:30)
+	at io.restassured.path.json.mapping.JsonPathObjectDeserializer$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.Jackson2Mapper.deserialize(Jackson2Mapper.groovy:58)
+	at io.restassured.mapper.ObjectMapper$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.parseWithJackson2(ObjectMapping.groovy:254)
+	at io.restassured.internal.mapping.ObjectMapping$parseWithJackson2$0.callStatic(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.deserialize(ObjectMapping.groovy:56)
+	at io.restassured.internal.mapping.ObjectMapping$deserialize.call(Unknown Source)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.as(RestAssuredResponseOptionsGroovyImpl.groovy:229)
+	at io.restassured.internal.RestAssuredResponseOptionsImpl.as(RestAssuredResponseOptionsImpl.java:169)
+	at tests.Final_TC01_06_Combined.TC_03_testSearch_filter_Author_Sort(Final_TC01_06_Combined.java:127)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "num_found" (class pojo.SearchResponse), not marked as ignorable (8 known properties: "q", "start", "numFoundExact", "documentationUrl", "num_Found", "docs", "numFound", "offset"])
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 63] (through reference chain: pojo.SearchResponse["num_found"])
+	at com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException.from(UnrecognizedPropertyException.java:61)
+	at com.fasterxml.jackson.databind.DeserializationContext.handleUnknownProperty(DeserializationContext.java:1153)
+	at com.fasterxml.jackson.databind.deser.std.StdDeserializer.handleUnknownProperty(StdDeserializer.java:2241)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownProperty(BeanDeserializerBase.java:1793)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownVanilla(BeanDeserializerBase.java:1771)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:316)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177)
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:342)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4905)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3848)
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:28)
+	... 36 more
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="7"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_04_testSearch_Filter_q_Page</p>
+            <p class="text-sm">
+              <span>9:15:26 am</span> / <span>00:00:02:104</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">TC_04_testSearch_Filter_q_Page</h5>
+<span class='badge badge-success'>01.18.2026 9:15:26 am</span>
+<span class='badge badge-danger'>01.18.2026 9:15:28 am</span>
+<span class='badge badge-default'>00:00:02:104</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:15:28 am</td>
+        <td>
+          Final Endpoint: https://openlibrary.org/search.json?q=the lord of the rings&page=1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:15:28 am</td>
+        <td>
+          Response Time: 2009 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>9:15:28 am</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.RuntimeException: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "num_found" (class pojo.SearchResponse), not marked as ignorable (8 known properties: "q", "start", "numFoundExact", "documentationUrl", "num_Found", "docs", "numFound", "offset"])
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 63] (through reference chain: pojo.SearchResponse["num_found"])
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:30)
+	at io.restassured.path.json.mapping.JsonPathObjectDeserializer$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.Jackson2Mapper.deserialize(Jackson2Mapper.groovy:58)
+	at io.restassured.mapper.ObjectMapper$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.parseWithJackson2(ObjectMapping.groovy:254)
+	at io.restassured.internal.mapping.ObjectMapping$parseWithJackson2$0.callStatic(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.deserialize(ObjectMapping.groovy:56)
+	at io.restassured.internal.mapping.ObjectMapping$deserialize.call(Unknown Source)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.as(RestAssuredResponseOptionsGroovyImpl.groovy:229)
+	at io.restassured.internal.RestAssuredResponseOptionsImpl.as(RestAssuredResponseOptionsImpl.java:169)
+	at tests.Final_TC01_06_Combined.TC_04_testSearch_Filter_q_Page(Final_TC01_06_Combined.java:193)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "num_found" (class pojo.SearchResponse), not marked as ignorable (8 known properties: "q", "start", "numFoundExact", "documentationUrl", "num_Found", "docs", "numFound", "offset"])
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 63] (through reference chain: pojo.SearchResponse["num_found"])
+	at com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException.from(UnrecognizedPropertyException.java:61)
+	at com.fasterxml.jackson.databind.DeserializationContext.handleUnknownProperty(DeserializationContext.java:1153)
+	at com.fasterxml.jackson.databind.deser.std.StdDeserializer.handleUnknownProperty(StdDeserializer.java:2241)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownProperty(BeanDeserializerBase.java:1793)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownVanilla(BeanDeserializerBase.java:1771)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:316)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177)
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:342)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4905)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3848)
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:28)
+	... 36 more
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="8"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">TC_05_testSearch_q_Fields</p>
+            <p class="text-sm">
+              <span>9:15:28 am</span> / <span>00:00:02:492</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">TC_05_testSearch_q_Fields</h5>
+<span class='badge badge-success'>01.18.2026 9:15:28 am</span>
+<span class='badge badge-danger'>01.18.2026 9:15:30 am</span>
+<span class='badge badge-default'>00:00:02:492</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:15:30 am</td>
+        <td>
+          Final Endpoint: https://openlibrary.org/search.json?q=crime and punishment&fields=key,title,author_name,editions
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:15:30 am</td>
+        <td>
+          Response Time: 2473 ms
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>9:15:30 am</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.RuntimeException: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "num_found" (class pojo.SearchResponse), not marked as ignorable (8 known properties: "q", "start", "numFoundExact", "documentationUrl", "num_Found", "docs", "numFound", "offset"])
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 65] (through reference chain: pojo.SearchResponse["num_found"])
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:30)
+	at io.restassured.path.json.mapping.JsonPathObjectDeserializer$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.Jackson2Mapper.deserialize(Jackson2Mapper.groovy:58)
+	at io.restassured.mapper.ObjectMapper$deserialize.call(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.parseWithJackson2(ObjectMapping.groovy:254)
+	at io.restassured.internal.mapping.ObjectMapping$parseWithJackson2$0.callStatic(Unknown Source)
+	at io.restassured.internal.mapping.ObjectMapping.deserialize(ObjectMapping.groovy:56)
+	at io.restassured.internal.mapping.ObjectMapping$deserialize.call(Unknown Source)
+	at io.restassured.internal.RestAssuredResponseOptionsGroovyImpl.as(RestAssuredResponseOptionsGroovyImpl.groovy:229)
+	at io.restassured.internal.RestAssuredResponseOptionsImpl.as(RestAssuredResponseOptionsImpl.java:169)
+	at tests.Final_TC01_06_Combined.TC_05_testSearch_q_Fields(Final_TC01_06_Combined.java:247)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "num_found" (class pojo.SearchResponse), not marked as ignorable (8 known properties: "q", "start", "numFoundExact", "documentationUrl", "num_Found", "docs", "numFound", "offset"])
+ at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 65] (through reference chain: pojo.SearchResponse["num_found"])
+	at com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException.from(UnrecognizedPropertyException.java:61)
+	at com.fasterxml.jackson.databind.DeserializationContext.handleUnknownProperty(DeserializationContext.java:1153)
+	at com.fasterxml.jackson.databind.deser.std.StdDeserializer.handleUnknownProperty(StdDeserializer.java:2241)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownProperty(BeanDeserializerBase.java:1793)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializerBase.handleUnknownVanilla(BeanDeserializerBase.java:1771)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.vanillaDeserialize(BeanDeserializer.java:316)
+	at com.fasterxml.jackson.databind.deser.BeanDeserializer.deserialize(BeanDeserializer.java:177)
+	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:342)
+	at com.fasterxml.jackson.databind.ObjectMapper._readMapAndClose(ObjectMapper.java:4905)
+	at com.fasterxml.jackson.databind.ObjectMapper.readValue(ObjectMapper.java:3848)
+	at io.restassured.internal.path.json.mapping.JsonPathJackson2ObjectDeserializer.deserialize(JsonPathJackson2ObjectDeserializer.java:28)
+	... 36 more
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view exception-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Exception</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">1</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log badge-danger'>7</span>
+</span>
+<p class="name">java.lang.RuntimeException</p>
+<p class="duration text-sm">7 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>java.lang.RuntimeException</h4>
+<span status="fail" class='badge log badge-danger'>7 failed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>09:15:16 am</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>TC06_Search_q_Fields1</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>09:15:18 am</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>TC_01_testSearch_Filter_q</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>09:15:21 am</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>TC_02_testSearch_Filter_title</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>09:15:22 am</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>TC_02_testSearch_Filter_title</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>09:15:24 am</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>TC_03_testSearch_filter_Author_Sort</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>09:15:26 am</td>
+<td>
+<a href="#" class="linked" test-id='7' id='7'>TC_04_testSearch_Filter_q_Page</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>09:15:28 am</td>
+<td>
+<a href="#" class="linked" test-id='8' id='8'>TC_05_testSearch_q_Fields</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Jan 18, 2026 09:15:06 am</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Jan 18, 2026 09:15:31 am</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>1</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>7</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='12%'>
+<b>1</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='87%'><b>7</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='5%'><b>1</b> events passed</small></div>
+<div>
+<small data-tooltip='38%'><b>7</b> events failed,
+<b data-tooltip='%'>10</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"TC06_Search_q_Fields":8.397,"TC06_Search_q_Fields1":2.633,"TC_01_testSearch_Filter_q":1.622,"TC_02_testSearch_Filter_title":1.198,"TC_02_testSearch_Filter_title":2.482,"TC_03_testSearch_filter_Author_Sort":1.55,"TC_04_testSearch_Filter_q_Page":2.104,"TC_05_testSearch_q_Fields":2.492
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Framework</td>
+<td>RestAssured + TestNG</td>
+</tr>
+<tr>
+<td>Tester</td>
+<td>Ankita Rai</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 1,
+failParent: 7,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 1,
+failEvents: 7,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 10
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>
